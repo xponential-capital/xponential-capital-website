@@ -1,0 +1,230 @@
+{
+  "site": {
+    "name": "Xponential Capital",
+    "tagline": "Investing in tomorrow's tech, today.",
+    "subtagline": "Where vision meets venture.",
+    "founded": 2019,
+    "location": "Sydney, Australia",
+    "description": "Xponential Capital is a Sydney-based investment firm backing frontier technology: energy, semiconductors, fintech and digital assets, electric vehicles, robotics and space exploration."
+  },
+  "quote": {
+    "text": "Someone is sitting in the shade today because someone planted a tree a long time ago.",
+    "author": "Warren Buffett"
+  },
+  "mission": {
+    "lead": "Our commitment at Xponential Capital is rooted in the belief that innovative ideas have the power to shape our world for the better.",
+    "paragraphs": [
+      "Our mission is to provide **funding to visionaries who aspire to enhance the future**. Our approach to achieving these advancements involves investing in energy, semiconductors, fintech and digital assets, electric vehicles, robotics, space travel and a host of other technology at the **frontlines of change**.",
+      "We firmly believe that the success of any venture is inherently tied to the **ethical standards** of the business with which we engage. Our investment decisions are guided not just by financial metrics but also by a thorough assessment of the **character and integrity** of the individuals and teams we support.",
+      "We prioritise partnerships with those who share our unwavering commitment to ethical business practices and transparency. By fostering an environment where **character is valued as much as competence**, we aim to contribute to a society that not only thrives financially but also upholds the highest standards of honesty, trustworthiness and social responsibility."
+    ],
+    "principles": [
+      {
+        "icon": "curve",
+        "title": "Frontier Technology",
+        "body": "We look for ideas that compound: technologies whose progress accelerates as they mature, backed early enough for the curve to matter."
+      },
+      {
+        "icon": "compass",
+        "title": "Character as Much as Competence",
+        "body": "We assess the integrity of founders and teams alongside the numbers, and their appetite for pushing technology forward."
+      },
+      {
+        "icon": "tree",
+        "title": "Long Horizons",
+        "body": "We buy to hold, ideally forever, and sell only when something fundamental changes. We plant trees whose shade others will sit in."
+      }
+    ]
+  },
+  "story": {
+    "heading": "Our Story",
+    "intro": "A company that grows the way the things it invests in do: slowly at first, then all at once.",
+    "milestones": [
+      {
+        "label": "2019",
+        "date": "2019-02",
+        "title": "The First Investment",
+        "body": "Xponential Capital began in February 2019 as a self-funded portfolio of public companies, first under the name Learn Buy and Sell."
+      },
+      {
+        "label": "2022",
+        "date": "2022",
+        "title": "Castles in the Air",
+        "body": "Our founder wrote Castles in the Air, setting out the conviction behind the firm: bold visions of the future need the will to pursue them and capital placed where it can help."
+      },
+      {
+        "label": "2023",
+        "date": "2023",
+        "title": "A Name for the Curve",
+        "body": "In 2023, Learn Buy and Sell became Xponential Capital, named for the shape of the progress we look for."
+      },
+      {
+        "label": "Today",
+        "date": "",
+        "title": "Character as Much as Competence",
+        "body": "A Sydney-based investment firm backing frontier technology, judging the integrity of founders and teams alongside the numbers."
+      },
+      {
+        "label": "Tomorrow",
+        "date": "",
+        "title": "Where Vision Meets Venture",
+        "body": "We plant trees whose shade others will sit in. Patience is part of the strategy."
+      }
+    ]
+  },
+  "areas": [
+    {
+      "slug": "energy",
+      "name": "Energy",
+      "summary": "Storage, generation and electrification.",
+      "thesis": [
+        "Cheaper, denser and safer energy storage changes what can be electrified, from vehicles to the grid itself.",
+        "We follow companies working on next-generation batteries, power electronics and the hardware that moves the world off combustion."
+      ],
+      "companies": [
+        {
+          "name": "Donut Lab",
+          "url": "https://www.donutlab.com/"
+        }
+      ],
+      "image": "https://images.unsplash.com/photo-1592263904934-b00851dc93eb?w=2000&q=80&fm=jpg&fit=crop"
+    },
+    {
+      "slug": "semiconductors",
+      "name": "Semiconductors",
+      "summary": "The chips that compute, connect and control.",
+      "thesis": [
+        "Every advance in artificial intelligence runs on silicon. Demand for computing power is compounding, and the companies that design the processors, accelerators and programmable logic inside data centres and devices sit at the base of that curve.",
+        "We follow leaders in AI accelerators and processors alongside smaller specialists whose low-power, programmable chips sit beside the big processors in servers, robots and cars."
+      ],
+      "companies": [
+        {
+          "name": "NVIDIA",
+          "url": "https://www.nvidia.com/"
+        },
+        {
+          "name": "AMD",
+          "url": "https://www.amd.com/"
+        },
+        {
+          "name": "Lattice Semiconductor",
+          "url": "https://www.latticesemi.com/"
+        },
+        {
+          "name": "Microchip Technology",
+          "url": "https://www.microchip.com/"
+        }
+      ],
+      "image": "https://images.unsplash.com/photo-1739168283356-d1b9bd1c0954?w=2000&q=80&fm=jpg&fit=crop"
+    },
+    {
+      "slug": "fintech",
+      "name": "Fintech & Digital Assets",
+      "summary": "Software, and Bitcoin, rebuilding how money moves and is stored.",
+      "thesis": [
+        "Payments, saving, lending and investing are being rebuilt in software, lowering costs and widening access.",
+        "Bitcoin adds a new kind of reserve asset with a fixed supply, and some listed companies now hold it on their balance sheets. We favour products and treasuries that earn trust: transparent, well-governed and built for the long term."
+      ],
+      "companies": [
+        {
+          "name": "Douugh",
+          "url": "https://douugh.com/"
+        },
+        {
+          "name": "Flint",
+          "url": "https://flint-dot-money.netlify.app/"
+        },
+        {
+          "name": "Bitcoin",
+          "url": "https://bitcoin.org/"
+        },
+        {
+          "name": "Strategy (MSTR)",
+          "url": "https://www.strategy.com/"
+        }
+      ],
+      "image": "https://images.unsplash.com/photo-1648098893250-1d03dce92467?w=2000&q=80&fm=jpg&fit=crop"
+    },
+    {
+      "slug": "electric-vehicles",
+      "name": "Electric Vehicles",
+      "summary": "Cars that are batteries, software and sensors on wheels.",
+      "thesis": [
+        "The car is becoming an electric, software-defined machine, and much of that change is being led by Chinese manufacturers that build their own batteries, chips and driver-assistance systems.",
+        "We follow carmakers that pair scale with vertical integration, and those pushing into autonomous driving and overseas markets."
+      ],
+      "companies": [
+        {
+          "name": "BYD",
+          "url": "https://www.byd.com/"
+        },
+        {
+          "name": "NIO",
+          "url": "https://www.nio.com/"
+        },
+        {
+          "name": "XPeng",
+          "url": "https://www.xpeng.com/"
+        }
+      ],
+      "image": "https://images.unsplash.com/photo-1692061157268-b128a8f37d6d?w=2000&q=80&fm=jpg&fit=crop"
+    },
+    {
+      "slug": "robotics",
+      "name": "Robotics",
+      "summary": "Machines that sense, decide and act.",
+      "thesis": [
+        "Better sensors, cheaper hardware and capable AI are bringing robots out of the cage and into warehouses, hospitals and homes.",
+        "We look for robotics companies solving real labour shortages with measurable returns."
+      ],
+      "companies": [],
+      "image": "https://images.unsplash.com/photo-1696258686286-1191184126aa?w=2000&q=80&fm=jpg&fit=crop"
+    },
+    {
+      "slug": "space-exploration",
+      "name": "Space Exploration",
+      "summary": "Falling launch costs open a new economy.",
+      "thesis": [
+        "Reusable rockets have cut the cost of reaching orbit, opening space to satellites, Earth observation and research that were once uneconomic.",
+        "We follow the companies building the infrastructure of that new economy."
+      ],
+      "companies": [
+        {
+          "name": "SpaceX",
+          "url": "https://www.spacex.com/"
+        }
+      ],
+      "image": "https://images.unsplash.com/photo-1654649451086-dd75d8170a27?w=2000&q=80&fm=jpg&fit=crop"
+    }
+  ],
+  "founderNote": {
+    "text": "The knowledge to build a better future is not lacking. What is missing is the will to grapple with hard problems, and capital placed where it can help. We provide the way.",
+    "name": "Temiremi Egwuenu",
+    "role": "Founder & CEO"
+  },
+  "founder": {
+    "name": "Temiremi Adesuwa Egwuenu",
+    "role": "Founder & CEO",
+    "bio": [
+      "Temiremi Adesuwa Egwuenu founded Xponential Capital in 2019 and leads it as CEO from Sydney, Australia. She holds a Bachelor of Applied Finance from Macquarie University.",
+      "At 17 she wrote her first book, Castles in the Air, which sets out the conviction behind the firm: that the future is built by matching ambition with capital."
+    ],
+    "photo": "/images/founder.jpg"
+  },
+  "book": {
+    "title": "Castles in the Air",
+    "author": "Temiremi Egwuenu",
+    "amazonUrl": "https://www.amazon.com.au/dp/B0CLV2644T",
+    "cover": "/images/castles-in-the-air.jpg",
+    "excerpt": [
+      "There are many who believe that lofty technological ambitions of a better future are castles in the air. But they need not be. The knowledge to realise these ambitions is not lacking.",
+      "What is missing is the desire to grapple with these challenges (the will) and the appropriate allocation of capital (the way). If these visions of the future are considered castles in the air by some, then the will and the way are their solid and certain foundations."
+    ]
+  },
+  "disclaimer": "Information on this website is general in nature and does not take into account your objectives, financial situation or needs. It is not financial product advice or an offer to invest. Companies named are ones we follow and are not recommendations.",
+  "contact": {
+    "heading": "Contact Us",
+    "intro": "Founders, partners and readers are all welcome to write to us.",
+    "body": "If you are building in one of our areas of interest, tell us what you are working on and where you are up to. We read every message."
+  }
+}
